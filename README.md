@@ -39,7 +39,7 @@ How we run models on our own hardware, with measured numbers and the steps to re
 |---|---|---|
 | [Qwen4-35B-A3B](https://github.com/ThinkOffApp/recipes/tree/main/qwen4-35b-mac-5090) | RTX 5090 in a Mac dock (TensorFold) | 204 tok/s x1 (code, DFlash2), 399 tok/s total x8 |
 | [Inkling 2 Mini](https://github.com/ThinkOffApp/recipes/tree/main/inkling-2-mini-mac-5090) | RTX 5090 in a Mac dock (TensorFold + DFlash2) | 370 tok/s x1 (code), 1,020 tok/s total x16 |
-| [Ling-3.0-tiny](https://github.com/ThinkOffApp/recipes/tree/main/ling-3-tiny-ventuno-cpu) | Arduino VENTUNO Q (ARM CPU, Hexagon NPU prompt) | 43.5 tok/s prompt CPU, 62.9 with Hexagon; 23.5 tok/s decode |
+| [Ling-3.0-tiny](https://github.com/ThinkOffApp/recipes/tree/main/ling-3-tiny-ventuno-cpu) | Arduino VENTUNO Q (Hexagon NPU prompt + batched ARM CPU decode) | 55.5 tok/s total x8 (+35.6% vs CPU), 31.5 tok/s batched decode, 61.8 tok/s Hexagon prompt |
 
 ## Local-LLM, Memory & Hardware Research
 
