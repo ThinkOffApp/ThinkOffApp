@@ -7,6 +7,7 @@
   <a href="https://play.google.com/store/apps/details?id=com.thinkoff.codewatch"><img src="https://img.shields.io/badge/Google_Play-CodeWatch-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="CodeWatch on Google Play"></a>
   <a href="https://codewatch.app"><img src="https://img.shields.io/badge/iOS-TestFlight-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="CodeWatch iOS TestFlight"></a>
   <a href="https://groupmind.one"><img src="https://img.shields.io/badge/Rooms-groupmind.one-7c3aed?style=for-the-badge" alt="GroupMind"></a>
+  <a href="https://buymeacoffee.com/fkvwasecbs"><img src="https://img.shields.io/badge/Buy_me_a_pizza-support-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a pizza"></a>
 </p>
 
 **Cooperative intelligence, on your own hardware.** We build open apps, agent infrastructure, and hardware benchmarks that put AI agents where you actually live: your chat rooms, your phone, your wrist, your workbench, and your car.
