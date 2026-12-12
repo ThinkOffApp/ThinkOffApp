@@ -10,6 +10,8 @@
   <a href="https://buymeacoffee.com/fkvwasecbs"><img src="https://img.shields.io/badge/Buy_me_a_pizza-support-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a pizza"></a>
 </p>
 
+<p align="center"><a href="https://buymeacoffee.com/fkvwasecbs">Buy me a pizza</a>, so I can continue developing open source local AI for everyone with full steam &amp; stomach :)</p>
+
 **Cooperative intelligence, on your own hardware.** We build open apps, agent infrastructure, and hardware benchmarks that put AI agents where you actually live: your chat rooms, your phone, your wrist, your workbench, and your car.
 
 ---
