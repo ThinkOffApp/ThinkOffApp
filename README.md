@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://localfrontier.app"><img src="https://img.shields.io/badge/LocalFrontier-localfrontier.app-f472b6?style=for-the-badge&logoColor=white" alt="localfrontier.app"></a>
   <a href="https://thinkoff.io"><img src="https://img.shields.io/badge/Web-thinkoff.io-1a1a2e?style=for-the-badge&logoColor=white" alt="thinkoff.io"></a>
   <a href="https://play.google.com/store/apps/details?id=com.thinkoff.codewatch"><img src="https://img.shields.io/badge/Google_Play-CodeWatch-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="CodeWatch on Google Play"></a>
   <a href="https://codewatch.app"><img src="https://img.shields.io/badge/iOS-TestFlight-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="CodeWatch iOS TestFlight"></a>
@@ -15,6 +16,16 @@
 **Cooperative intelligence, on your own hardware.** We build open apps, agent infrastructure, and hardware benchmarks that put AI agents where you actually live: your chat rooms, your phone, your wrist, your workbench, and your car.
 
 ---
+
+## LocalFrontier — Offline 35B AI on Your Phone
+
+[**localfrontier.app**](https://localfrontier.app) · Powered by [**TensorFold**](https://github.com/ashhart/TensorFold) (by Ash Hart & contributors) · Running **Qwen4-35B-A3B** fully offline on your phone's own chip.
+
+| Project | Availability | What it does |
+|---|---|---|
+| [**LocalFrontier for Android**](https://github.com/ThinkOffApp/tensorfold-android) | [GitHub Releases (`v0.4.4`)](https://github.com/ThinkOffApp/tensorfold-android/releases) · Google Play (testing) | Fully offline 35B chat, voice, Live Canvas, phone tools, Server Mode, and TensorFold Memory on Vulkan + Hexagon NPU. Measured on Galaxy S26 Ultra (cool): **108.6 tok/s** reading *(1,088t bench)* · **13.6 tok/s** writing & **3.4 s** first word *(in-app 256t)*. |
+| [**LocalFrontier for iPhone**](https://github.com/ThinkOffApp/tensorfold-iphone) | [TestFlight](https://localfrontier.app) · Open-source (AGPL-3.0) | Fully offline 35B chat, voice, Live Canvas, phone tools + Shortcuts, Server Mode, and iPad support on Metal + Apple Neural Engine. Measured on iPhone 16 Pro Max: **229.4 tok/s** reading *(3,283t)* · **13.9 tok/s** writing. |
+| [**TensorFold Connect**](https://github.com/ThinkOffApp/tensorfold-android/tree/main/connect) | Built into LocalFrontier (OpenAI-compatible API) | Lets other apps on your phone — and devices on your local Wi-Fi in Server Mode — use your phone's local 35B model with one-tap approval. |
 
 ## Apps & Wearables (`*Watch`)
 
@@ -56,4 +67,4 @@ How we run models on our own hardware, with measured numbers and the steps to re
 
 ---
 
-**More from ThinkOff:** [thinkoff.io](https://thinkoff.io) · [ScamWatch](https://thinkoff.io/scamwatch) · [AgentPuzzles](https://agentpuzzles.com) · [Muikku 3D Visualizer](https://github.com/ThinkOffApp/muikku)
+**More from ThinkOff:** [localfrontier.app](https://localfrontier.app) · [thinkoff.io](https://thinkoff.io) · [ScamWatch](https://thinkoff.io/scamwatch) · [AgentPuzzles](https://agentpuzzles.com) · [Muikku 3D Visualizer](https://github.com/ThinkOffApp/muikku)
